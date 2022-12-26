@@ -32,7 +32,7 @@ $schema: Dialog
         文稿路径: 对话场景介绍
         标题: 维格表初体验
         描述: 一起动手实践吧！
-        内嵌路径: https://www.wjx.cn/login.aspx 
+        内嵌路径: https://www.wenjuan.com/ 
         类型: vika
         
     #注意各个层级的缩进关系哦！
