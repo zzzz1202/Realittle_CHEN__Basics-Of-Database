@@ -1,0 +1,27 @@
+$schema: Dialog
+
+对话:
+  标题: 腾讯报名系统
+  
+  大纲列表:
+    - 标题: 制作并发布问卷
+      等级: 1
+    - 标题: 导出问卷结果
+      等级: 1
+      
+  人物列表:
+    - 姓名: 毛毛  
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+                
+    - 姓名: 大乾  
+      方向: right   
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+
+  内容:
+    - 发言:
+        谁: 毛毛
+        说:
+        - |
+
+
+https://docs.qq.com/sheet/DUUFoenpJaWdHYWdr?tab=BB08J2
