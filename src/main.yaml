@@ -45,7 +45,7 @@ $schema: Dialog
     
     
     - 练习场:
-        类型: vika
+        类型: desktop
         文稿路径: 腾讯报名系统
         标题: 腾讯文档
         内嵌路径: https://docs.qq.com
