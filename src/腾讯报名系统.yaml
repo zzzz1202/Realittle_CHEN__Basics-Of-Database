@@ -21,7 +21,14 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-        - |
+        - 首先我们来登录腾讯文档。
 
+    - 更新练习场:
+        内嵌路径: https://docs.qq.com/sheet/DUUFoenpJaWdHYWdr?tab=BB08J2
 
-https://docs.qq.com/sheet/DUUFoenpJaWdHYWdr?tab=BB08J2
+    - 旁白: 正在进入模拟报名系统后台
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 好了，你已进入
