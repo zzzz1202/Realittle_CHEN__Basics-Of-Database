@@ -31,4 +31,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 好了，你已进入
+          - 好了，你已进入我们的模拟报名系统后台。
+          - 待会我将给你一份表单，让你填写。你将会在这张表上看到你所填写的结果~
+    - 更新练习场:
+        内嵌路径: https://docs.qq.com/form/page/DUWx5WFFoT0RNQlRt#/fill-detail
