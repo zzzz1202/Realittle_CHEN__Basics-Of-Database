@@ -1,5 +1,5 @@
 {
-  "name": "表单设计×数据库基础",
+  "name": "表单设计×数据库基础 (内测)",
   "description": "通过表单设计实操，让小白理解数据表基本概念，学会设置字段类型；同时从问卷填写便捷性出发，给小白培养“用户思维”。",
   "version": "0.0.1",
   "main": "main",
@@ -11,5 +11,6 @@
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  }
+  },
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/AeNNiVHQbDtKcKW9VjFeD.webp.png"
 }
