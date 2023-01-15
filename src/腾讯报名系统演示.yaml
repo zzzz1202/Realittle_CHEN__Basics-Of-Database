@@ -26,6 +26,12 @@ $schema: Dialog
 
     - 旁白: 正在进入【模拟报名系统】后台
 
+    - 更新练习场: 
+        类型: vika
+        参数: 
+          vika:
+            表格标识: shriVllHxdh3uEll3YULQ
+
     - 发言:
         谁: 毛毛
         说:
